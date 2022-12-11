@@ -1,3 +1,3 @@
-# Total War Warhammer 3
+# Organizational
 
 - [Lord Randomization](Lord-Randomization)
