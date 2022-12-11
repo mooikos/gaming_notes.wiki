@@ -9,7 +9,8 @@ if 1 on each lord
   - a race with 6 lords gets a total of 6/59 > ~ 1/9.8 
 if 1 on each race 
 - **problem** lords of more populous races are played less
-proportional system
+
+a proportional system
 - attempts to correct slight both solutions
 
 ## Proportional System
